@@ -40,6 +40,8 @@ Try it from memory first, and open the lessons only when you are stuck.
 
 ## Walkthrough
 
+The walkthrough is for you: explaining your work shows you what you really understand.
+
 Add a section called `Walkthrough` to your README, and answer these questions in your own words, in one or two
 sentences each:
 

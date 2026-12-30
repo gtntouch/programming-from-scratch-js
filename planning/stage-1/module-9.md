@@ -11,4 +11,4 @@
 - 9.4 Building in small steps with Git
 - 9.5 Testing and refactoring
 - 9.6 Writing a README
-- 9.7 Explaining your code and receiving review
+- 9.7 Explaining your code; optional mentor review

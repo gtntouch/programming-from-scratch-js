@@ -22,7 +22,10 @@ node --test
 ```
 
 Passing tests show your code behaves as expected. They do not replace understanding it.
-Do not use AI assistants for the exercises.
+Do not use AI assistants for the exercises: you learn by solving them yourself.
+
+## Solutions
+Each module on the course website has a separate page with solutions. Try the exercise first.
 
 ## Automated checks
 Every push runs the tests on GitHub (see the **Actions** tab). A red mark means some

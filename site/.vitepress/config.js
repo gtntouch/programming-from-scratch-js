@@ -30,6 +30,7 @@ export default defineConfig({
               { text: '0.5 Git basics, part 2', link: '/en/module-0/publish-to-github' },
               { text: '0.6 Getting help', link: '/en/module-0/getting-help' },
               { text: 'Project: first repository', link: '/en/module-0/project' },
+              { text: 'Solutions', link: '/en/module-0/solutions' },
             ],
           },
         ],

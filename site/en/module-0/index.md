@@ -24,5 +24,7 @@ By the end you will have:
 | [0.6 How to ask for help and read documentation](./getting-help) | 0.5 hours |
 | [Project: first repository](./project) | 1.5 hours |
 
+The [solutions](./solutions) to the exercises with tests are on a separate page. Try the exercises first.
+
 Some of these titles contain words you may not know yet. Each word is explained in its lesson, and
 you can look it up later in the [glossary](/en/glossary).

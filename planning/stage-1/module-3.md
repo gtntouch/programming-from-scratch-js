@@ -2,7 +2,7 @@
 
 - **Hours:** 30
 - **Project:** Dice game
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 3.1 Declaring and calling functions

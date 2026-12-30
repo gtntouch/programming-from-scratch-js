@@ -11,14 +11,17 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 | Topic | Decision |
 | --- | --- |
 | Programming language | JavaScript |
-| Audience | University students |
+| Audience | Motivated university students |
 | Format | Self-paced |
-| AI assistants | Banned for students |
+| Assessment | Honest self-study: no exam, no certificate, no strict control. Students check themselves, and nothing blocks their progress |
+| AI assistants | Banned for students, for the sake of their own learning |
 | Stage 1 scope | No advanced topics, no frameworks |
 | Stage 1 plan | Blended design, ten modules, about 280 hours |
-| Checkpoints | Auto-graded after each of Modules 1-8, plus one live interview at the end of Stage 1 |
-| Capstone review | A mentor reviews each project |
-| Mentors | The course author at first, more as student numbers grow |
+| Checkpoints | Self-checks after each of Modules 1-8, with a suggested time limit. They do not block progress, and they say what to review if the student struggles |
+| Reference solutions | Published, separate from the tasks, with advice to try first |
+| Practice interview | Optional, live, at the end of Stage 1 |
+| Capstone review | By a mentor, optional, on request |
+| Mentors | The course author at first, more if requests grow |
 | Interview and review language | English or Russian, student's choice |
 | Platform | GitHub: lessons in repositories, tests run by GitHub Actions |
 | Website | VitePress static site on GitHub Pages |
@@ -33,6 +36,6 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 
 ## Risks
 - Stage 1 alone does not make a student job-ready.
-- The AI ban cannot be enforced technically. Explain the reason to students.
+- The AI ban relies on honesty. Explain to students that it is there for their own learning.
 - Employers may expect juniors to use AI tools. Reconsider a short module at the end of Stage 2.
 - Hour estimates are untested until the pilot.

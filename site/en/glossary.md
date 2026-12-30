@@ -16,7 +16,7 @@ Introduced in: [Variables](/en/module-1/variables)
 
 ## AI assistant {#ai-assistant}
 
-A tool that writes text or code when you describe what you want. Students may not use one in this course.
+A tool that writes text or code when you describe what you want. Do not use one in this course: you learn by solving the problems yourself.
 
 Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
@@ -34,7 +34,7 @@ Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
 ## Checkpoint {#checkpoint}
 
-A task with a time limit at the end of a module, checked automatically. You need to pass it to continue.
+A few new tasks at the end of a module, with a suggested time limit. You use them to check yourself and to see what to review. They do not stop you from continuing.
 
 Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
@@ -229,6 +229,12 @@ Introduced in: [Git basics, part 2](/en/module-0/publish-to-github)
 A file that explains what is in a folder or repository and how to use it. Usually called `README.md`.
 
 Introduced in: [Git basics, part 2](/en/module-0/publish-to-github)
+
+## Reference solution {#reference-solution}
+
+A finished example of how a task can be solved. Try the task yourself before you look at it.
+
+Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
 ## Remote {#remote}
 

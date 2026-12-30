@@ -52,7 +52,8 @@ The exercises for the whole course are in one repository. You make a copy of it 
 
 1. Open [programming-from-scratch-js-exercises](https://github.com/gtntouch/programming-from-scratch-js-exercises).
 2. Click **Use this template**, then **Create a new repository**.
-3. Enter the name `js-exercises` and choose **Private**, so that your solutions do not spoil the exercises for others.
+3. Enter the name `js-exercises` and choose **Public** or **Private**, as you prefer. A public copy is easier to show when
+   you ask for help.
 4. Click the button that creates the repository.
 
 The new repository is on GitHub, but not yet on your computer. To [clone](/en/glossary#clone) a repository means to download it with its
@@ -150,6 +151,8 @@ and push it.
 1. **Predict, run, modify:** `module-0/three-lines`
 2. **Fix:** `module-0/broken-program`
 3. **Write:** `module-0/stairs`
+
+When you have solved an exercise, or tried hard and are still stuck, look at the [solutions](./solutions).
 
 When all three are solved, open the **Actions** tab. Is the latest run green? If some exercises of later modules are already in your
 repository, it is still red. In that case, open the run and find the names of your three exercises.

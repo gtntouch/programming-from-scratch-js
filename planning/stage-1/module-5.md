@@ -2,7 +2,7 @@
 
 - **Hours:** 30
 - **Project:** Expense tracker
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 5.1 Properties and values

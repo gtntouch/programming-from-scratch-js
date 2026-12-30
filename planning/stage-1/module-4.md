@@ -2,7 +2,7 @@
 
 - **Hours:** 40
 - **Project:** Quiz, tic-tac-toe
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 4.1 Creating arrays and accessing elements

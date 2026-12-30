@@ -2,7 +2,7 @@
 
 - **Hours:** 25
 - **Project:** Ticket price calculator
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 1.1 What a program is: instructions and execution order

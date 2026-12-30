@@ -2,7 +2,7 @@
 
 - **Hours:** 25
 - **Project:** Number guessing game
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 2.1 Why repetition is needed

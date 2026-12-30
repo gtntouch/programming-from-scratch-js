@@ -1,20 +1,23 @@
 # Setup
 
-**State:** repository, VitePress site (`en`, `ru`), Pages deployment, exercise template (`exercises/`, published to the template repository) and its tests workflow exist. The private repository is not built yet.
+**State:** repository, VitePress site (`en`, `ru`), Pages deployment, exercise template (`exercises/`, published to the template repository) and its tests workflow exist.
 
 ## Parts
 
 | Part | Where |
 | --- | --- |
 | Lessons | VitePress site on GitHub Pages |
-| Exercises and projects | Template repository each student copies |
+| Exercises, checkpoints and projects | Template repository each student copies |
+| Reference solutions | A solutions page per module on the site |
 | Feedback | Node's test runner, locally and on GitHub Actions |
 | Questions | GitHub Discussions |
 
 ## Proposed layout
 - `site/en/module-N/` and `site/ru/module-N/`: lessons, with matching file names
 - `site/.vitepress/`: site configuration
-- `exercises/module-N/`: exercise sources and tests, published to the student template
+- `exercises/module-N/`: exercises and checkpoint with their tests, published to the student template
+- `solutions/module-N/`: reference solutions, with the same folder names as in `exercises/`. The page
+  `site/en/module-N/solutions.md` includes these files. They are not copied to the student template
 
 ## Tools
 - A current LTS version of Node.js, npm, Git
@@ -24,7 +27,6 @@
 - Create the repository.
 - In **Settings > Pages**, set the source to **GitHub Actions**.
 - On a free GitHub plan, Pages needs a public repository. That also makes `planning/` public.
-  Keep checkpoints and solutions in a separate private repository.
 
 ## Publishing the student template
 `exercises/` is copied by hand to the root of `gtntouch/programming-from-scratch-js-exercises`

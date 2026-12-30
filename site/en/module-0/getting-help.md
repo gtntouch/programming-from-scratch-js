@@ -49,7 +49,7 @@ Nobody can answer this one. Now the second:
 
 > **Exercise broken-program: "consol is not defined"**
 >
-> I want the program to print four lines. It prints one and then stops with this message:
+> I want the program to print four lines. It prints two and then stops with this message:
 >
 > `ReferenceError: consol is not defined`
 >
@@ -67,7 +67,8 @@ Two more rules:
 
 - **Send code and messages as text, not as a picture.** People can copy and search text. On GitHub, put a line with three `` ` `` marks before the
   code and another one after it, and it stays readable.
-- **Do not post complete solutions** to exercises, and do not ask for them. Ask for a hint.
+- **Ask for a hint, not for a finished solution**, and give hints when you help others. Anyone who wants to see a solution can
+  open the solutions page of the module.
 
 While you write such a question, you will often find the answer yourself. That is not wasted time. It is one of the best ways to solve a problem.
 

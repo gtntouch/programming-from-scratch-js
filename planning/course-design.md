@@ -5,12 +5,16 @@ The design blends three concepts:
 - **Read, Fix, Build** sets the exercise cycle: predict, run, fix, modify, write.
 - **Project Spiral** adds a small working project to each module.
 
-## Assessment and support
+## Self-checking and support
+The course trusts students to be honest with themselves (see `overview.md`).
+
 - Automated tests give feedback on exercises.
-- A timed, auto-graded checkpoint on new material ends each of Modules 1-8 and must be passed to continue.
-- A live interview at the end of Stage 1 checks that students can work without help.
+- A checkpoint ends each of Modules 1-8: tasks the student has not seen before, with tests and a suggested time limit.
+  It does not block progress. For each task it names the lessons to review if the student struggles.
+- Reference solutions are published apart from the tasks. Each solutions page starts with advice to try first.
+- An optional practice interview at the end of Stage 1 lets students try working without help.
 - Students explain each project in a short written or recorded walkthrough.
-- A mentor reviews each capstone.
+- A mentor reviews a capstone on request.
 - Questions go to GitHub Discussions.
 
-Students can see and edit tests in their own repositories, so a passed checkpoint is only a signal.
+Tests and checkpoints are tools for the student, not proof for anyone else.

@@ -24,7 +24,8 @@ Do not read all of `planning/`, and do not load other modules "for context".
 - Stage 1 has no frameworks and no advanced topics. Use only what the current or an earlier module has taught.
 - Explain every new term at its first mention in course order and add it to the glossary (see `planning/overview.md`).
 - Students may not use AI assistants. This does not restrict work on the course itself.
-- Checkpoint tasks and reference solutions never go in a public repository.
+- Students check themselves. Do not write anything that polices them or blocks their progress.
+- Publish reference solutions separately from the tasks, with advice to try first.
 - A new or changed decision goes in `planning/overview.md`. Do not restate decisions elsewhere.
 - Ask the course author before changing a recorded decision.
 

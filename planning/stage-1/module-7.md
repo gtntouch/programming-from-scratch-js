@@ -2,7 +2,7 @@
 
 - **Hours:** 25
 - **Project:** To-do app that saves its data
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 7.1 Splitting a program into modules: `import` and `export`

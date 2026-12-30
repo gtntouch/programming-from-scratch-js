@@ -1,6 +1,6 @@
 # Backlog
 
-Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = course author, C = Claude Code.
+Status: `[ ]` to do, `[~]` in progress, `[x]` done, `[-]` dropped. Keep IDs stable. Owner: A = course author, C = Claude Code.
 
 ## Phase 1: Foundation
 - [x] B-01 (A) Create the GitHub repository and add these files
@@ -9,15 +9,15 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = 
 - [x] B-04 (C) Publish to GitHub Pages with GitHub Actions; A sets the Pages source
 - [x] B-05 (C) Create the student exercise template with Node's test runner
 - [x] B-06 (C) Add the automated test workflow
-- [ ] B-07 (A) Create a private repository for checkpoints and solutions
+- [-] B-07 (A) Create a private repository for checkpoints and solutions (dropped: they are public)
 
 ## Phase 2: First modules
-- [~] B-08 (C) Write Module 0; A reviews (written, waiting for review)
-- [ ] B-09 (C) Write Module 1 with exercises, tests and checkpoint; A reviews
+- [~] B-08 (C) Write Module 0; A reviews (published; revised for the self-study decisions, waiting for review)
+- [ ] B-09 (C) Write Module 1 with exercises, tests, checkpoint and solutions; A reviews
 
 ## Phase 3: Early pilot
 - [ ] B-10 (A) Recruit a few students and pilot Modules 0 and 1
-- [ ] B-11 (A) Time the live interview and review work per student
+- [ ] B-11 (A) Ask pilot students whether they would want a practice interview or a capstone review; try one interview and time it
 - [ ] B-12 (A, C) Revise the course design and hour estimates
 
 ## Phase 4: Full Stage 1
@@ -46,4 +46,4 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = 
 - [x] B-27 (C) Create the public student template repository and publish `exercises/` to it; needs author approval. Decide what to do with the failing `module-0/example` exercise (skip it in the B-06 workflow or remove it)
 - [ ] B-28 (A) Turn on GitHub Discussions for the course repository; lesson 0.6 links to it. Needed before the pilot (B-10)
 - [ ] B-29 (A, C) Decide how students get exercises of later modules: a copy made from the template does not receive updates. Needed before B-09 is published
-- [ ] B-30 (C) Publish the Module 0 exercises to the student template; needs author approval after the B-08 review
+- [x] B-30 (C) Publish the Module 0 exercises to the student template

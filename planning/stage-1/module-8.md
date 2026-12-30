@@ -2,7 +2,7 @@
 
 - **Hours:** 30
 - **Project:** File search tool
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 8.1 What an algorithm is

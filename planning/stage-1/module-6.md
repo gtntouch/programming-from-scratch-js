@@ -2,7 +2,7 @@
 
 - **Hours:** 25
 - **Project:** Tests and fixes for the expense tracker
-- **Checkpoint:** timed, auto-graded
+- **Checkpoint:** self-check, suggested time limit
 
 ## Topics
 - 6.1 Syntax, runtime and logic errors

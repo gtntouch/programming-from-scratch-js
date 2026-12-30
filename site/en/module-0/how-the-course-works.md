@@ -1,6 +1,6 @@
 # 0.1 How the course works
 
-**Goal:** know how to study in this course, what is checked, and why you work without AI.
+**Goal:** know how to study in this course, how to check yourself, and why you work without AI.
 
 ## What you are learning
 
@@ -53,18 +53,34 @@ A person would notice the problem. A computer does not: it follows the instructi
 Instruction 4 has to come before instruction 3.
 :::
 
-## What is checked
+## How you check yourself
+
+This course has no exam and no certificate, and nobody controls your work. It is made for people who want to learn, and it
+trusts you to be honest with yourself. These tools show you where you stand:
 
 - **Tests.** Most exercises come with [tests](/en/glossary#test): small programs that run your code and
   check that it does what the task asks. You can run them as often as you like.
 - **Projects.** Every module ends with a small project. For each one you write or record a short
-  [walkthrough](/en/glossary#walkthrough), in which you explain in your own words how it works.
-- **Checkpoints.** Each of Modules 1 to 8 ends with a [checkpoint](/en/glossary#checkpoint): a task
-  with a time limit, on material you have not seen before, which is checked automatically.
-  You need to pass it to continue. Module 0 has no checkpoint.
+  [walkthrough](/en/glossary#walkthrough), in which you explain in your own words how it works. If you cannot explain
+  a part, you have found something to look at again.
+- **Checkpoints.** Each of Modules 1 to 8 ends with a [checkpoint](/en/glossary#checkpoint): a few tasks you have not seen
+  before, with a suggested time limit. It does not stop you from continuing. If you struggle with a task, the checkpoint
+  tells you which lessons to review. Module 0 has no checkpoint.
 - **Capstone.** In Module 9 you build an application of your own, the
-  [capstone](/en/glossary#capstone). An experienced developer reviews it.
-- **Interview.** At the end you solve tasks in a live conversation, in English or Russian.
+  [capstone](/en/glossary#capstone). If you would like an experienced developer to look at it, you can ask for a review.
+- **Practice interview.** At the end you can try solving tasks in a live conversation, as in a job interview, in English or
+  Russian. It is optional.
+
+## Reference solutions
+
+A [reference solution](/en/glossary#reference-solution) is a finished example of how a task can be solved. The course publishes
+one for each exercise that has tests, on a separate page in each module.
+
+Try the task yourself first, and give it real time. Then the solution is useful in two cases:
+
+- **You have solved the task.** Compare. The two may look different and both be right.
+- **You are stuck, and hints have not helped.** Read the solution until you understand it, close the page, and write your own from
+  memory. If you cannot, read it again. Copying it teaches you nothing.
 
 ## No AI assistants
 
@@ -72,21 +88,18 @@ An [AI assistant](/en/glossary#ai-assistant) is a tool that writes text or code 
 you want. ChatGPT, Claude, Gemini and GitHub Copilot are examples. **In this course you may not use them**,
 whether for exercises, projects or checkpoints, or to explain a task to you.
 
-The reason is practical. You learn to program by being stuck and finding your own way out. An assistant removes
-exactly that part. The code appears, it often works, and it feels like progress, but you have not
+This rule is there for your own learning. You learn to program by being stuck and finding your own way out. An assistant
+removes exactly that part. The code appears, it often works, and it feels like progress, but you have not
 practised anything. You usually notice this only later, when you have to work without help.
 
 There is a second reason. AI assistants make mistakes that look convincing. To notice them, you need to be able to
 read and judge code yourself, and that is what you are learning here.
 
-Nobody can watch your screen, so this rule depends on you. The checkpoints and the interview will show
-you whether you kept it.
+Nobody will check whether you keep this rule. If you break it, the only person who loses something is you.
 
 **You may use** this course, search engines, books, articles, videos and other people's explanations.
 If a search engine shows an AI answer at the top of the page, scroll past it. Asking other people is
 welcome too, and lesson 0.6 shows how to do it well.
-
-**Do not copy finished solutions**, whoever wrote them.
 
 ## When it gets difficult
 
@@ -96,6 +109,7 @@ It will, and that does not mean you are bad at this. Try the following:
 - Explain the problem out loud, step by step, as if to a friend.
 - Take a break. After 30 minutes without progress, a walk helps more than another 30 minutes.
 - Then ask for help.
+- Look at the reference solution last.
 
 ## Exercises
 
