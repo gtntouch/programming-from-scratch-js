@@ -28,6 +28,7 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 | Course name | Programming from scratch with JavaScript |
 | Repository | `programming-from-scratch-js`, public (needed for GitHub Pages on a free plan; `planning/` is public) |
 | Student template | Public template repository `programming-from-scratch-js-exercises`, published from `exercises/` |
+| Exercise updates | One template for all modules. Exercises are published before the pilot or launch that needs them, so students copy it once. Later corrections are replaced by hand, file by file. If the pilot shows that corrections are frequent, consider a fork instead |
 | Student progress tracking | Not needed at Stage 1 |
 | Course languages | English and Russian |
 | Development language | English |

@@ -45,5 +45,5 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done, `[-]` dropped. Keep IDs stab
 - [ ] B-26 (A, C) Outline Stage 2 in detail
 - [x] B-27 (C) Create the public student template repository and publish `exercises/` to it; needs author approval. Decide what to do with the failing `module-0/example` exercise (skip it in the B-06 workflow or remove it)
 - [ ] B-28 (A) Turn on GitHub Discussions for the course repository; lesson 0.6 links to it. Needed before the pilot (B-10)
-- [ ] B-29 (A, C) Decide how students get exercises of later modules: a copy made from the template does not receive updates. Needed before B-09 is published
+- [x] B-29 (A, C) Decide how students get exercises of later modules: one template, published before each pilot and the launch (see `overview.md`)
 - [x] B-30 (C) Publish the Module 0 exercises to the student template
