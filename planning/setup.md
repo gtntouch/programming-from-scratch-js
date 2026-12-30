@@ -1,6 +1,6 @@
 # Setup
 
-**State:** repository, VitePress site (`en`, `ru`), Pages deployment and the exercise template source (`exercises/`) exist. The separate template repository, tests workflow and private repository are not built yet.
+**State:** repository, VitePress site (`en`, `ru`), Pages deployment, exercise template (`exercises/`, published to the template repository) and its tests workflow exist. The private repository is not built yet.
 
 ## Parts
 
@@ -25,3 +25,8 @@
 - In **Settings > Pages**, set the source to **GitHub Actions**.
 - On a free GitHub plan, Pages needs a public repository. That also makes `planning/` public.
   Keep checkpoints and solutions in a separate private repository.
+
+## Publishing the student template
+`exercises/` is copied by hand to the root of `gtntouch/programming-from-scratch-js-exercises`
+(a GitHub template repository). There is no automation yet. Its Tests workflow fails on a fresh copy
+because unsolved exercises fail; that is expected.

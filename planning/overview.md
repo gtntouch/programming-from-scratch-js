@@ -24,6 +24,7 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 | Website | VitePress static site on GitHub Pages |
 | Course name | Programming from scratch with JavaScript |
 | Repository | `programming-from-scratch-js`, public (needed for GitHub Pages on a free plan; `planning/` is public) |
+| Student template | Public template repository `programming-from-scratch-js-exercises`, published from `exercises/` |
 | Student progress tracking | Not needed at Stage 1 |
 | Course languages | English and Russian |
 | Development language | English |
