@@ -43,3 +43,4 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = 
 
 ## Later
 - [ ] B-26 (A, C) Outline Stage 2 in detail
+- [ ] B-27 (C) Create the public student template repository and publish `exercises/` to it; needs author approval. Decide what to do with the failing `module-0/example` exercise (skip it in the B-06 workflow or remove it)
