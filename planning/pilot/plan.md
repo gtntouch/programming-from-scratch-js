@@ -16,6 +16,7 @@ conclusions here.
 - 3 to 5 students who have never programmed or only a little. Expect one or two to stop early.
 - At least one on Windows, and one on Linux if you can find one.
 - Not only close friends: they tend to be too polite.
+- Note which language each student uses. Compare times and problems within one language first: a problem in only one of them points to the translation.
 
 ## Schedule
 Assumes 9 to 10 hours a week. Students set their own pace, so move the dates rather than push them.
@@ -56,6 +57,7 @@ These limits are suggestions. With so few students, treat them as a reason to lo
 | Half of the students stop | Pause new modules, and find out why first |
 
 ## Correcting during the pilot
+- **Both languages:** make every correction in English and in Russian.
 - **Lessons:** correct them at any time. The site updates after a push.
 - **Exercises:** students have their own copies, which do not update. Correct `exercises/`, publish to the template, then tell each student which file
   to replace.

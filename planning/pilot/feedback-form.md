@@ -1,5 +1,7 @@
 # Pilot feedback form
 
+Russian version: `feedback-form.ru.md`.
+
 Send each student a copy of the part below the line. They return it privately, once after each module.
 
 ---

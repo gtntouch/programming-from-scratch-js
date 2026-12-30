@@ -1,7 +1,7 @@
 # Languages and development phases
 
 The course is written in English first. Russian is translated after the English Stage 1 is piloted and stable,
-and before the public launch.
+and before the public launch. There is one exception for the pilot, see `overview.md`.
 
 ## Phases
 1. **Foundation:** website and repositories, ready for two languages.

@@ -1,5 +1,7 @@
 # Pilot invitation
 
+Russian version: `invitation.ru.md`.
+
 Text to send to students. Replace everything in `[brackets]` first.
 
 ---
@@ -11,8 +13,8 @@ Hi [name],
 I am making a free course that teaches programming from zero, with JavaScript. The first two modules are ready, and I am looking for a few students to
 try them before I write the rest. Would you like to be one of them?
 
-**Who it is for:** university students who have never programmed, or only a little. The lessons are in English, so you should be comfortable
-reading simple English.
+**Who it is for:** university students who have never programmed, or only a little. You can take the course in English or in
+Russian.
 
 **What you will do:** set up your computer, learn the basics of Git and GitHub, and write your first programs. At the end you will have built a ticket
 price calculator that asks questions, checks the answers and applies a set of rules.
@@ -41,6 +43,7 @@ If you would like to take part, reply by [date] and tell me:
 1. Have you programmed before? If so, what?
 2. Which system does your computer have: Windows, macOS or Linux?
 3. How many hours a week could you study, from [start date]?
+4. Which language would you like to use: English or Russian?
 
 [your name]
 [how to reach you]

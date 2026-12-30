@@ -34,6 +34,7 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 | Development language | English |
 | New terms | Explained at first mention, in course order across all modules, and added to the student glossary (`site/en/glossary.md`, `site/ru/glossary.md`). Lessons link the term to its entry. Entries have the term, a short plain explanation and a link to the introducing lesson. Russian entries also show the English term |
 | Russian translation | Machine or AI draft, checked by a Russian-speaking developer |
+| Pilot exception for Russian | For the early pilot only, Modules 0 and 1 are also translated into Russian, before the English text is frozen. The plan in `languages.md` stays as it is for everything else. During the pilot, corrections go into both languages. Russian exercise tasks are in `README.ru.md` next to `README.md`; exercise code, test names and required answers such as `yes` stay English |
 
 ## Risks
 - Stage 1 alone does not make a student job-ready.

@@ -72,6 +72,7 @@ Each exercise is in a folder of its own, for example `module-0/three-lines`:
 | File | Purpose |
 | --- | --- |
 | `README.md` | the task |
+| `README.ru.md` | the same task in Russian |
 | `exercise.js` | your code goes here |
 | `exercise.test.js` | the tests; read them if you like, but do not change them |
 
