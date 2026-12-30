@@ -8,7 +8,7 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = 
 - [x] B-03 (C) Set up VitePress with `en` and `ru` locales
 - [x] B-04 (C) Publish to GitHub Pages with GitHub Actions; A sets the Pages source
 - [x] B-05 (C) Create the student exercise template with Node's test runner
-- [ ] B-06 (C) Add the automated test workflow
+- [~] B-06 (C) Add the automated test workflow
 - [ ] B-07 (A) Create a private repository for checkpoints and solutions
 
 ## Phase 2: First modules
