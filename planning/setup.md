@@ -1,6 +1,6 @@
 # Setup
 
-**State:** repository and VitePress site (`en`, `ru`) exist. Pages deployment, exercise template, tests workflow and the private repository are not built yet.
+**State:** repository, VitePress site (`en`, `ru`), Pages deployment and the exercise template source (`exercises/`) exist. The separate template repository, tests workflow and private repository are not built yet.
 
 ## Parts
 
