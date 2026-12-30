@@ -1,0 +1,45 @@
+# Backlog
+
+Status: `[ ]` to do, `[~]` in progress, `[x]` done. Keep IDs stable. Owner: A = course author, C = Claude Code.
+
+## Phase 1: Foundation
+- [x] B-01 (A) Create the GitHub repository and add these files
+- [x] B-02 (A) Choose the course name
+- [x] B-03 (C) Set up VitePress with `en` and `ru` locales
+- [ ] B-04 (C) Publish to GitHub Pages with GitHub Actions; A sets the Pages source
+- [ ] B-05 (C) Create the student exercise template with Node's test runner
+- [ ] B-06 (C) Add the automated test workflow
+- [ ] B-07 (A) Create a private repository for checkpoints and solutions
+
+## Phase 2: First modules
+- [ ] B-08 (C) Write Module 0; A reviews
+- [ ] B-09 (C) Write Module 1 with exercises, tests and checkpoint; A reviews
+
+## Phase 3: Early pilot
+- [ ] B-10 (A) Recruit a few students and pilot Modules 0 and 1
+- [ ] B-11 (A) Time the live interview and review work per student
+- [ ] B-12 (A, C) Revise the course design and hour estimates
+
+## Phase 4: Full Stage 1
+- [ ] B-13 Module 2
+- [ ] B-14 Module 3
+- [ ] B-15 Module 4
+- [ ] B-16 Module 5
+- [ ] B-17 Module 6
+- [ ] B-18 Module 7
+- [ ] B-19 Module 8
+- [ ] B-20 Module 9, capstone
+
+## Phase 5: Stage 1 pilot
+- [ ] B-21 (A) Pilot Stage 1
+- [ ] B-22 (A, C) Revise and freeze the English content
+
+## Phase 6: Russian translation
+- [ ] B-23 (A) Find a Russian-speaking developer to check the translation
+- [ ] B-24 (C) Translate Stage 1; the checker reviews
+
+## Phase 7: Launch
+- [ ] B-25 (A) Publish Stage 1 in both languages
+
+## Later
+- [ ] B-26 (A, C) Outline Stage 2 in detail
