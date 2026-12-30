@@ -98,6 +98,8 @@ If you ask more questions than the task says, you will see this message: `ask() 
 
 - **`ReferenceError: ask is not defined`**: the line with `import` is missing.
 - **`Cannot find module '.../helpers/ask.js'`**: the file is not in a folder such as `module-1/practice`, or the path in the first line is different.
+- **`ParserError` or `syntax error`, with `ask(` in the message:** you typed JavaScript into the terminal. The terminal does not run it.
+  Put the code in a file and run the file with `node`.
 - **The program does nothing:** perhaps it is waiting for you. Is there a question without a text?
 
 ## Exercises
