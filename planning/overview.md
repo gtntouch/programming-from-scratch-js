@@ -27,6 +27,7 @@ The goal is readiness for a junior developer job. The focus is programming itsel
 | Student progress tracking | Not needed at Stage 1 |
 | Course languages | English and Russian |
 | Development language | English |
+| New terms | Explained at first mention, in course order across all modules, and added to the student glossary (`site/en/glossary.md`, `site/ru/glossary.md`). Lessons link the term to its entry. Entries have the term, a short plain explanation and a link to the introducing lesson. Russian entries also show the English term |
 | Russian translation | Machine or AI draft, checked by a Russian-speaking developer |
 
 ## Risks

@@ -12,7 +12,10 @@ export default defineConfig({
       link: '/en/',
       description: 'A self-paced course from zero to junior developer readiness.',
       themeConfig: {
-        nav: [{ text: 'Home', link: '/en/' }],
+        nav: [
+          { text: 'Home', link: '/en/' },
+          { text: 'Glossary', link: '/en/glossary' },
+        ],
         sidebar: [],
       },
     },
@@ -22,7 +25,10 @@ export default defineConfig({
       link: '/ru/',
       description: 'Самостоятельный курс: от нуля до готовности к работе junior-разработчиком.',
       themeConfig: {
-        nav: [{ text: 'Главная', link: '/ru/' }],
+        nav: [
+          { text: 'Главная', link: '/ru/' },
+          { text: 'Глоссарий', link: '/ru/glossary' },
+        ],
         sidebar: [],
       },
     },
