@@ -13,7 +13,7 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done, `[-]` dropped. Keep IDs stab
 
 ## Phase 2: First modules
 - [~] B-08 (C) Write Module 0; A reviews (published; revised for the self-study decisions, waiting for review)
-- [~] B-09 (C) Write Module 1 with exercises, tests, checkpoint and solutions; A reviews (written, waiting for review)
+- [~] B-09 (C) Write Module 1 with exercises, tests, checkpoint and solutions; A reviews (published, waiting for review)
 
 ## Phase 3: Early pilot
 - [ ] B-10 (A) Recruit a few students and pilot Modules 0 and 1
@@ -47,5 +47,5 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done, `[-]` dropped. Keep IDs stab
 - [ ] B-28 (A) Turn on GitHub Discussions for the course repository; lesson 0.6 links to it. Needed before the pilot (B-10)
 - [x] B-29 (A, C) Decide how students get exercises of later modules: one template, published before each pilot and the launch (see `overview.md`)
 - [x] B-30 (C) Publish the Module 0 exercises to the student template
-- [ ] B-31 (C) Publish the Module 1 exercises and the updated `helpers/` and `README.md` to the student template; needs author approval. Needed before the pilot (B-10)
+- [x] B-31 (C) Publish the Module 1 exercises and the updated `helpers/` and `README.md` to the student template
 - [ ] B-32 (A) Try `ask()` on Windows in PowerShell and the VS Code terminal, also with letters outside English. Needed before the pilot (B-10)
