@@ -76,7 +76,10 @@ work there unless you say otherwise. These four commands are enough for now:
 | `cd ..` | goes up, to the folder that contains the current one |
 | `cd ~` | goes to your home folder, from anywhere |
 
-## Example: a folder for the course
+## Create your course folder
+
+Do not skip this step: all later lessons use the folder you create here. Its name is `js-course`, and it will hold all your work
+for the course.
 
 Type these commands one at a time, and look at the result of each before you type the next:
 
@@ -87,7 +90,7 @@ cd js-course
 pwd
 ```
 
-The last command shows a path that ends in `js-course`. You will keep all your course work in this folder.
+The last command shows a path that ends in `js-course`. If it does, your folder is ready.
 
 On Windows, `mkdir` also prints a small table about the new folder. On macOS and Linux it prints nothing.
 Printing nothing is normal: in the terminal, silence usually means that everything went well.

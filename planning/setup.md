@@ -22,6 +22,8 @@
 ## Tools
 - A current LTS version of Node.js, npm, Git
 - ES modules; `node --test` for tests; no other test framework
+- `exercises/helpers/ask.js`: input for student programs. It waits for the answer without asynchronous code, which Stage 1 does not teach.
+  In tests, `runProgram(url, answers)` types the answers
 
 ## Manual steps for the course author
 - Create the repository.
