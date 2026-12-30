@@ -54,7 +54,7 @@ Nobody can answer this one. Now the second:
 > `ReferenceError: consol is not defined`
 >
 > I have compared line 4 with the lesson but I cannot see a difference.
-> I use Windows and Node v24.24.0.
+> I use Windows and Node v26.15.1.
 
 This one can be answered in a minute. A good question has four parts:
 

@@ -49,3 +49,4 @@ Status: `[ ]` to do, `[~]` in progress, `[x]` done, `[-]` dropped. Keep IDs stab
 - [x] B-30 (C) Publish the Module 0 exercises to the student template
 - [x] B-31 (C) Publish the Module 1 exercises and the updated `helpers/` and `README.md` to the student template
 - [ ] B-32 (A) Try `ask()` on Windows in PowerShell and the VS Code terminal, also with letters outside English. Needed before the pilot (B-10)
+- [ ] B-33 (A) Go through lesson 0.3 from start to finish on a clean Windows and a clean Linux computer. Needed before the pilot (B-10)

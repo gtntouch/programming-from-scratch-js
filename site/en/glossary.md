@@ -78,7 +78,7 @@ Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
 To download a repository with its whole history. The copy on your computer is also called a clone.
 
-Introduced in: [Git basics, part 2](/en/module-0/publish-to-github)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## Code {#code}
 
@@ -90,7 +90,7 @@ Introduced in: [How the course works](/en/module-0/how-the-course-works)
 
 A program for writing code. It stores plain text and colours the parts of the code. This course uses Visual Studio Code.
 
-Introduced in: [Installing Node.js and a code editor](/en/module-0/install-tools)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## Command {#command}
 
@@ -222,13 +222,13 @@ Introduced in: [Files, folders and the terminal](/en/module-0/files-and-terminal
 
 A program that records the changes in a folder, so that you can see and use its earlier states.
 
-Introduced in: [Git basics, part 1](/en/module-0/git-basics)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## GitHub {#github}
 
 A website that stores Git repositories, so that you have a second copy and can share your work.
 
-Introduced in: [Git basics, part 1](/en/module-0/git-basics)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## GitHub Actions {#github-actions}
 
@@ -288,7 +288,7 @@ Introduced in: [Comparisons and logical operators](/en/module-1/comparisons)
 
 Short for "long-term support": a version that receives corrections for years. Choose it when you install Node.
 
-Introduced in: [Installing Node.js and a code editor](/en/module-0/install-tools)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## Markdown {#markdown}
 
@@ -312,7 +312,7 @@ Introduced in: [Type conversion and special values](/en/module-1/type-conversion
 
 A program that runs JavaScript files on your computer. Also called *Node*.
 
-Introduced in: [Installing Node.js and a code editor](/en/module-0/install-tools)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## null {#null}
 
@@ -402,7 +402,7 @@ Introduced in: [Git basics, part 2](/en/module-0/publish-to-github)
 
 A folder whose changes Git records. Often shortened to *repo*.
 
-Introduced in: [Git basics, part 1](/en/module-0/git-basics)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## Stack trace {#stack-trace}
 
@@ -496,9 +496,9 @@ Introduced in: [Variables](/en/module-1/variables)
 
 ## Version {#version}
 
-A numbered release of a program, such as `v24.24.0`.
+A numbered release of a program, such as `v26.15.1`.
 
-Introduced in: [Installing Node.js and a code editor](/en/module-0/install-tools)
+Introduced in: [Set up your computer](/en/module-0/setup)
 
 ## Walkthrough {#walkthrough}
 

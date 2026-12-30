@@ -17,12 +17,15 @@ By the end you will have:
 | --- | --- |
 | [0.1 How the course works](./how-the-course-works) | 1 hour |
 | [0.2 Files, folders and the terminal](./files-and-terminal) | 1.5 hours |
-| [0.3 Installing Node.js and a code editor](./install-tools) | 1 hour |
+| [0.3 Set up your computer](./setup) | 2 hours |
 | [0.4 Running your first program](./first-program) | 1.5 hours |
-| [0.5 Git basics, part 1: saving your work](./git-basics) | 1.5 hours |
-| [0.5 Git basics, part 2: publishing to GitHub](./publish-to-github) | 1.5 hours |
+| [0.5 Git basics, part 1: saving your work](./git-basics) | 1 hour |
+| [0.5 Git basics, part 2: publishing to GitHub](./publish-to-github) | 1 hour |
 | [0.6 How to ask for help and read documentation](./getting-help) | 0.5 hours |
 | [Project: first repository](./project) | 1.5 hours |
+
+All installation is in [lesson 0.3](./setup), with separate steps for Windows, macOS and Linux. If you have a new computer later, that is the only
+lesson you need to repeat, after creating the folder `js-course` from lesson 0.2.
 
 The [solutions](./solutions) to the exercises with tests are on a separate page. Try the exercises first.
 

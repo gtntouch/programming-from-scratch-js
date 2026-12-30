@@ -1,12 +1,12 @@
 # 0.5 Git basics, part 2: publishing to GitHub
 
-**Goal:** put a repository online, and get your own copy of the course exercises.
+**Goal:** put a repository online, and solve your first exercises with tests.
 
 So far your commits exist only on your computer. If it breaks, they are lost. On GitHub you have a second copy, and you can show
 your work to others.
 
-Use the terminal inside VS Code for this whole lesson. The first time you contact GitHub, a browser window or a
-message in VS Code asks you to sign in. Follow it. Later, your computer remembers you.
+Use the terminal inside VS Code for this whole lesson. If GitHub asks you to sign in, follow the browser window or the message in VS Code, as in
+[lesson 0.3](./setup).
 
 ## Example: publish first-program
 
@@ -46,26 +46,10 @@ Everything in a public repository can be read by anyone, including the old commi
 personal data.
 :::
 
-## Get the course exercises
+## Your exercises are a repository too
 
-The exercises for the whole course are in one repository. You make a copy of it that belongs to you.
-
-1. Open [programming-from-scratch-js-exercises](https://github.com/gtntouch/programming-from-scratch-js-exercises).
-2. Click **Use this template**, then **Create a new repository**.
-3. Enter the name `js-exercises` and choose **Public** or **Private**, as you prefer. A public copy is easier to show when
-   you ask for help.
-4. Click the button that creates the repository.
-
-The new repository is on GitHub, but not yet on your computer. To [clone](/en/glossary#clone) a repository means to download it with its
-whole history. In the terminal:
-
-```sh
-cd ~/js-course
-git clone https://github.com/YOUR-USERNAME/js-exercises.git
-```
-
-You now have a folder `js-exercises`. It is a repository already, and it already knows its remote, so it needs no `git init`
-and no `git remote add`.
+In lesson 0.3 you cloned `js-exercises` from GitHub. It is a repository already, and it already knows its remote, so it needs no `git init`
+and no `git remote add`. You can commit and push there straight away.
 
 Your folders should look like this:
 
@@ -78,6 +62,8 @@ js-course
 ```
 
 The folder `js-course` itself is not a repository. Never put one repository inside another.
+
+If you do not have `js-exercises` yet, do [step 6 of lesson 0.3](./setup#step-6-get-the-course-exercises) now.
 
 ## What is in an exercise folder
 

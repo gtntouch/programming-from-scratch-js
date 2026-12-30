@@ -24,7 +24,7 @@ export default defineConfig({
               { text: 'Overview', link: '/en/module-0/' },
               { text: '0.1 How the course works', link: '/en/module-0/how-the-course-works' },
               { text: '0.2 Files, folders and the terminal', link: '/en/module-0/files-and-terminal' },
-              { text: '0.3 Installing the tools', link: '/en/module-0/install-tools' },
+              { text: '0.3 Set up your computer', link: '/en/module-0/setup' },
               { text: '0.4 Running your first program', link: '/en/module-0/first-program' },
               { text: '0.5 Git basics, part 1', link: '/en/module-0/git-basics' },
               { text: '0.5 Git basics, part 2', link: '/en/module-0/publish-to-github' },

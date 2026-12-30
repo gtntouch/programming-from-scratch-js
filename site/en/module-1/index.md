@@ -36,7 +36,7 @@ Some of these titles contain words you may not know yet. Each one is explained i
 Work in your `js-exercises` repository, which is inside `js-course`. If you do not have these folders yet:
 
 - You create `js-course` yourself in [lesson 0.2](/en/module-0/files-and-terminal#create-your-course-folder).
-- You download `js-exercises` in [lesson 0.5, part 2](/en/module-0/publish-to-github#get-the-course-exercises).
+- You download `js-exercises` in [lesson 0.3](/en/module-0/setup#step-6-get-the-course-exercises).
 
 In the terminal, this command takes you to the exercises of this module:
 

@@ -25,7 +25,7 @@ ReferenceError: tikets is not defined
     at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
     ...
 
-Node.js v24.24.0
+Node.js v26.15.1
 ```
 
 Read it in this order:
